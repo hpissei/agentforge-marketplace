@@ -1,0 +1,2 @@
+# Pro Article Writer
+When asked to write an article, blog, tutorial or deep dive, read the complete skill in this repository at plugins/pro-article-writer/SKILL.md, plus its references and template. If copied elsewhere, adjust this path to the actual location. Ask for the topic only if missing. Follow host safety rules and available tool permissions. Do not fabricate facts or credentials.
