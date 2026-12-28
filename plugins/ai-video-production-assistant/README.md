@@ -2,6 +2,8 @@
 
 Version 0.4.0 — cross-platform instruction package.
 
+![AI Video Production Assistant production workflow](assets/production-workflow.svg)
+
 Plan continuous AI films, select an image provider, review boundary frames and authorize WAN video only after explicit image approval. The portable source of truth is [continuous-production](skills/continuous-production/SKILL.md).
 
 ## Host setup
