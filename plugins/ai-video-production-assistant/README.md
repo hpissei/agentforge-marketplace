@@ -1,40 +1,27 @@
 # AI Video Production Assistant
 
-**Version:** 0.3.0 | **Category:** Video production | **Marketplace:** AgentForge
+Version 0.4.0 — cross-platform instruction package.
 
-An instruction-driven plugin for planning continuous AI films, selecting an image provider, reviewing still frames, and generating WAN video only after explicit approval.
+Plan continuous AI films, select an image provider, review boundary frames and authorize WAN video only after explicit image approval. The portable source of truth is [continuous-production](skills/continuous-production/SKILL.md).
 
-## Features
-- Gemini (Nano Banana) or free Pollinations alternative, subject to availability and terms
-- Manual image upload and review
-- Character references, storyboard and boundary-frame continuity
-- WAN 2.7 first/last reference workflow with mandatory human approval
-- Production ledger, voiceover and editing guidance
+## Host setup
 
-## Structure
-```text
-ai-video-production-assistant/
-├── .codex-plugin/plugin.json
-├── plugin.json
-├── README.md
-└── skills/continuous-production/SKILL.md
-```
+- **ChatGPT / Codex:** retain the existing .codex-plugin and plugin.json manifests for compatible hosts. Install through your host's supported plugin or skill mechanism. Connect Gemini and WAN separately where supported.
+- **Claude Code:** load this directory as a plugin using the .claude-plugin/plugin.json manifest, or copy skills/continuous-production into .claude/skills/ in a project. Invoke the skill by name. Claude.ai users can upload the skill folder as a ZIP using its Skills interface if enabled; this is not a Claude.ai plugin installation.
+- **Gemini CLI:** copy skills/continuous-production into .gemini/skills/ (project) or use a supported .agents/skills/ location. Alternatively add the text of SKILL.md to your Gemini context. Check the installed CLI version and skill discovery. Gemini web chat can use the instructions as a prompt; it does not automatically install this plugin.
+- **GitHub Copilot:** copy skills/continuous-production into .github/skills/ in the target repository for supported agent surfaces. Alternatively use the included Copilot instructions as a repository instruction file. Check the specific Copilot surface for skill support.
+- **Other agents:** load the portable SKILL.md as instructions, or use it as a manual prompt. Host-specific tools and permissions remain separate.
 
-## Setup
-Import the plugin using a compatible plugin host. Connect the Gemini and WAN integrations as needed. Verify current provider capabilities, quotas, costs and licensing. The Pollinations route may have changed; verify its current documentation before use. No API keys are included. Never commit credentials.
+## Providers and safety gate
 
-## Example
-Create a 5-minute, 16:9, 2D anime horror film about Inunaki Village. Let me choose an image provider, show all images for review, and wait for explicit authorization before generating WAN videos.
+Choose Gemini, Pollinations Classic (subject to current terms, availability and limits), or manual image upload. Inspect tool schemas before calls. For Gemini explicitly request aspect_ratio 16:9 and a selected model where supported; do not silently fall back to square. Pollinations may lack reference conditioning and may have watermarks; verify current terms and commercial rights. Ask before sending private content to third parties.
 
-## Workflow
-1. Define the story and production constraints.
-2. Select an image provider and create character references.
-3. Generate and review boundary frames; reuse each scene's last frame as the next scene's first frame.
-4. Obtain explicit approval of the exact image versions and permission to start WAN.
-5. Generate authorized clips and deliver editing guidance.
+Reuse the exact last frame of each scene as the next scene's first frame. Show all assets and versions for review. STOP until the user explicitly approves the exact images AND authorizes WAN generation. No paid retries or provider changes without permission. WAN 2.7 first/last reference requires an available compatible tool and accessible approved assets; otherwise provide manual prompts and a handoff. No credentials are included.
 
-## Limitations
-This is a prompt-and-skill package, not a hosted generation service. Provider integrations, accessible frame URLs and compatible WAN tools are required for automation. Free providers may have watermarks, rate limits and limited reference support. Review commercial rights before publishing. No paid retries without authorization.
+## Manual handoff
 
-## Source
-The continuous-production skill is in [skills/continuous-production/SKILL.md](skills/continuous-production/SKILL.md). See the [marketplace](../../README.md) for the repository overview.
+Provide the story, character bible, scene map, image prompts, asset IDs and versions, first/last frame mapping, motion prompts (under 5000 characters), duration, aspect ratio, voiceover, editing guidance and approval status. Distinguish prompts from generated assets. Do not claim that clips were generated or assembled when they were not.
+
+## Compatibility notes
+
+This is a portable skill and host adapters, not a hosted generation service. Support depends on the host, version, permissions and connected tools; no automatic cross-platform account connection is provided. Test each host with a small project before production. See [host adapters](adapters/README.md).
