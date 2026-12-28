@@ -1,0 +1,30 @@
+{
+  "name": "ai-video-production-assistant",
+  "version": "0.3.0",
+  "description": "Continuous AI video production with selectable image providers and approved WAN generation.",
+  "author": {
+    "name": "HEETESH PANGHANTI"
+  },
+  "keywords": [
+    "video",
+    "gemini",
+    "pollinations",
+    "wan",
+    "storyboard",
+    "continuity"
+  ],
+  "skills": "./skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": "Create a continuous AI video production package.",
+        "developerName": "HEETESH PANGHANTI",
+        "displayName": "AI Video Production Assistant",
+        "longDescription": "Plan connected scenes, choose an image provider, review and approve images before WAN video generation.",
+        "shortDescription": "Continuous video workflows"
+      }
+    }
+  }
+}
