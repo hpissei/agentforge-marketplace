@@ -1,6 +1,7 @@
 ---
 name: pro-article-writer
 description: Writes comprehensive, role-aware, SEO-friendly tutorial articles in Markdown. Use for article, blog, tutorial, deep-dive, guide, explainer and Medium post requests, especially role/persona, curiosity hooks, diagrams, pros and cons, and internal workings.
+disable-model-invocation: true
 ---
 
 # Pro Article Writer

@@ -1,6 +1,7 @@
 ---
 name: continuous-production
 description: Coordinate continuous AI video production with selectable Gemini or free image generation and mandatory human approval before WAN video.
+disable-model-invocation: true
 ---
 # Continuous production
 Act as director, storyboard artist and production coordinator.
