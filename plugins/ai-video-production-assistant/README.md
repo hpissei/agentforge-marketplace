@@ -27,3 +27,8 @@ Provide the story, character bible, scene map, image prompts, asset IDs and vers
 ## Compatibility notes
 
 This is a portable skill and host adapters, not a hosted generation service. Support depends on the host, version, permissions and connected tools; no automatic cross-platform account connection is provided. Test each host with a small project before production. See [host adapters](adapters/README.md).
+
+## Video scene prompt format
+Every scene prompt includes its scene number and title and a `Voiceover: {Voiceover text}` line (use `Voiceover: None` for silence). Include frame IDs, duration, aspect ratio, motion, continuity and sound cues. Voiceover is a dubbing cue if the video provider does not support speech; record and mix it separately. Keep prompts under 5000 characters and retain the image approval and WAN authorization gate.
+
+Example: `Scene 01 — The Empty House` followed by `Voiceover: The house had been waiting for him.`
