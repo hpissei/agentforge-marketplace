@@ -27,3 +27,14 @@ This is a portable instruction skill, not a bundled provider integration. On Cha
 For Gemini image generation explicitly pass aspect_ratio="16:9" and the selected model when supported; inspect the schema first. If unsupported, explain and request a supported alternative rather than silently changing format. If a model fails, verify available models before retrying. For any provider, preserve the chosen aspect ratio and record actual dimensions and reference support. For non-16:9 projects, use the user's requested ratio and explain provider limitations.
 
 The approval gate applies in every host and manual workflow. Never initiate WAN generation without explicit approval of exact image versions and explicit authorization to start. If the host cannot access approved frame assets or WAN 2.7 first/last mode, stop and supply a handoff rather than claiming generation. See the plugin README for host setup and limitations.
+
+## Mandatory video scene prompt format
+Every WAN scene prompt must begin with `Scene {number} — {title}` and include a separate `Voiceover: {Voiceover text}` line with the full spoken narration in the requested language. Use `Voiceover: None` for silence. Match narration to clip duration. Include first/last frame IDs, duration, aspect ratio, camera, action, continuity and sound cues. Keep the complete prompt under 5000 characters. If speech is unsupported, treat voiceover as a dubbing cue and supply it separately for recording; never claim audio was generated. The existing image approval and WAN authorization gate remains mandatory.
+
+Example:
+```
+Scene 01 — The Empty House
+First frame: F00; Last frame: F01; Duration: 8s; Aspect: 16:9
+Visual: Slow push toward the doorway; lantern flickers.
+Voiceover: The house had been waiting for him.
+```
