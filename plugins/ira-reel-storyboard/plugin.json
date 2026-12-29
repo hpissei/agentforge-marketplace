@@ -1,0 +1,8 @@
+{
+  "name": "ira-reel-storyboard",
+  "version": "1.0.0",
+  "description": "Portable Ira reel storyboard skill",
+  "skills": [
+    "skills/ira-reel-storyboard/SKILL.md"
+  ]
+}
