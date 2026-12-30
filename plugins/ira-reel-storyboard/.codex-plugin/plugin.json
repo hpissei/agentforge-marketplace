@@ -1,6 +1,6 @@
 {
   "name": "ira-reel-storyboard",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Create Ira discovery reel storyboards, image prompts and narration.",
   "skills": "./skills/",
   "interface": {
@@ -14,5 +14,9 @@
       "Image prompts",
       "Voiceover scripts"
     ]
+  },
+  "author": {
+    "name": "AgentForge Marketplace",
+    "url": "https://github.com/hpissei/agentforge-marketplace"
   }
 }
