@@ -1,0 +1,18 @@
+{
+  "name": "ira-reel-storyboard",
+  "version": "1.0.1",
+  "description": "Create Ira discovery reel storyboards, image prompts and narration.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Ira Reel Storyboard",
+    "shortDescription": "Create cinematic Ira reel storyboards",
+    "longDescription": "Build vertical discovery reel storyboards, scene prompts and voiceover scripts featuring Ira.",
+    "developerName": "AgentForge Marketplace",
+    "category": "Productivity",
+    "capabilities": [
+      "Storyboard",
+      "Image prompts",
+      "Voiceover scripts"
+    ]
+  }
+}

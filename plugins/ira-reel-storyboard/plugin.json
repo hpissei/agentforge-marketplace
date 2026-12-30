@@ -1,8 +1,5 @@
 {
   "name": "ira-reel-storyboard",
-  "version": "1.0.0",
-  "description": "Portable Ira reel storyboard skill",
-  "skills": [
-    "skills/ira-reel-storyboard/SKILL.md"
-  ]
+  "version": "1.0.1",
+  "description": "Create Ira discovery reel storyboards, image prompts and narration."
 }
